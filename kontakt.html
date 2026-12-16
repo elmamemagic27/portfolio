@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="bs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Elma Memagić</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="vrh">
+    <header>
+        <div class="header-container">
+
+            <a href="index.html" class="logo">EM.</a>
+
+            <nav>
+                <ul>
+                    <li>
+                        <a href="index.html" class="nav-link">Početna</a>
+                    </li>
+                    <li>
+                        <a href="projekti.html" class="nav-link">Projekti</a>
+                    </li>
+                    <li>
+                        <a href="blog.html" class="nav-link">Blog</a>
+                    </li>
+                    <li>
+                        <a href="kontakt.html" class="nav-link active" aria-current="page">Kontakt</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+
+    <main>
+
+        <section class="uvod-stranice">
+
+            <p class="oznaka">KONTAKT / SARADNJA</p>
+
+            <h1>Kontakt</h1>
+
+            <p>
+                Otvorena sam za nove profesionalne prilike,
+                saradnju, mentorstvo i razmjenu iskustava
+                iz oblasti razvoja i testiranja softvera.
+            </p>
+
+        </section>
+
+        <section class="sekcija">
+
+            <h2>Kontaktirajte me</h2>
+
+            <div class="kontakt-raspored">
+
+                <div class="kontakt-informacije">
+
+                    <p class="oznaka">POVEŽIMO SE</p>
+
+                    <h3>Profesionalna saradnja</h3>
+
+                    <p>
+                        Ukoliko ste zainteresovani za saradnju,
+                        imate pitanja o mojim projektima ili
+                        želite razmijeniti profesionalna iskustva,
+                        slobodno popunite kontakt formu.
+                    </p>
+                    <h3>E-mail adresa</h3>
+
+                    <p>
+                        <a href="mailto:elma.memagic@example.com" class="email-link">
+                            elma.memagic@example.com
+                        </a>
+                    </p>
+
+                    <h3>Lokacija</h3>
+
+                    <p>Sarajevo, Bosna i Hercegovina</p>
+
+                    <h3>Oblasti interesovanja</h3>
+
+                    <ul>
+                        <li>Automatizacija testiranja</li>
+                        <li>Razvoj softvera</li>
+                        <li>Tehnološke inovacije</li>
+                        <li>Profesionalno mentorstvo</li>
+                    </ul>
+
+                </div>
+
+                <form class="kontakt-forma" id="kontakt-forma">
+
+                    <fieldset>
+
+                        <legend>Kontakt podaci</legend>
+
+                        <div class="polje">
+                            <label for="ime">Ime i prezime *</label>
+                            <input type="text" id="ime" placeholder="Unesite ime i prezime" required>
+                        </div>
+
+                        <div class="polje">
+                            <label for="email">E-mail adresa *</label>
+                            <input type="email" id="email" placeholder="primjer@email.com" required>
+                        </div>
+
+                        <div class="polje">
+                            <label for="kompanija">Naziv kompanije</label>
+                            <input type="text" id="kompanija" placeholder="Unesite naziv kompanije">
+                        </div>
+
+                        <div class="polje">
+                            <label for="tema">Tema poruke *</label>
+
+                            <select id="tema" required>
+
+                                <option value="">Odaberite temu</option>
+                                <option value="saradnja">
+                                    Profesionalna saradnja
+                                </option>
+                                <option value="projekti">
+                                    Pitanja o projektima
+                                </option>
+                                <option value="mentorstvo">
+                                    Mentorstvo
+                                </option>
+                                <option value="ostalo">
+                                    Ostalo
+                                </option>
+
+                            </select>
+                        </div>
+
+                        <div class="polje">
+                            <label for="datum">Željeni datum sastanka</label>
+                            <input type="date" id="datum">
+                        </div>
+
+                        <div class="polje">
+                            <label for="poruka">Poruka *</label>
+
+                            <textarea id="poruka" rows="5" minlength="10" placeholder="Unesite svoju poruku"
+                                required></textarea>
+                        </div>
+
+                        <p class="napomena">
+                            Polja označena zvjezdicom (*) su obavezna.
+                            Forma je demonstrativna i ne šalje stvarne poruke.
+                        </p>
+
+                        <div class="forma-dugmad">
+
+                            <button type="submit" class="dugme primarno">
+                                Pošalji poruku
+                            </button>
+
+                            <button type="reset" class="dugme sekundarno">
+                                Obriši unos
+                            </button>
+
+                        </div>
+
+                    </fieldset>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <section class="sekcija">
+
+            <p class="oznaka">LOKACIJA</p>
+
+            <h2>Gdje se nalazim</h2>
+
+            <p>
+                Sarajevo je grad u kojem sam započela svoje
+                obrazovanje i profesionalnu karijeru.
+            </p>
+
+            <iframe class="mapa"
+                src="https://maps.google.com/maps?q=Sarajevo%2C%20Bosnia%20and%20Herzegovina&t=&z=12&ie=UTF8&iwloc=&output=embed"
+                title="Mapa Sarajeva, Bosna i Hercegovina" loading="lazy">
+            </iframe>
+
+        </section>
+
+        <section class="sekcija">
+
+            <p class="oznaka">FAQ</p>
+
+            <h2>Često postavljana pitanja</h2>
+
+            <div class="faq-lista">
+
+                <details>
+                    <summary>
+                        Kojim oblastima se profesionalno bavite?
+                    </summary>
+
+                    <p>
+                        Bavim se automatizacijom testiranja,
+                        razvojem testnih okruženja i unapređenjem
+                        kvaliteta softverskih proizvoda.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>
+                        Koje tehnologije najčešće koristite?
+                    </summary>
+
+                    <p>
+                        Najčešće koristim Java, Selenium,
+                        TestNG, Python, SQL, Git i Jenkins.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>
+                        Da li ste otvoreni za profesionalnu saradnju?
+                    </summary>
+
+                    <p>
+                        Da, otvorena sam za saradnju na projektima
+                        iz oblasti razvoja i testiranja softvera,
+                        kao i za razmjenu profesionalnih iskustava.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>
+                        Da li pružate mentorstvo početnicima?
+                    </summary>
+
+                    <p>
+                        Da, posebno me interesuje mentorstvo
+                        mladih inženjera koji žele započeti
+                        karijeru u oblasti kvaliteta softvera.
+                    </p>
+                </details>
+
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-kolone">
+
+                <div class="footer-kolona">
+                    <a href="index.html" class="logo">EM.</a>
+                    <p class="footer-ime">Elma Memagić</p>
+                    <p>Senior SDET</p>
+                </div>
+
+                <div class="footer-kolona">
+                    <p class="footer-naslov">Navigacija</p>
+
+                    <div class="footer-links">
+                        <a href="index.html">Početna</a>
+                        <a href="projekti.html">Projekti</a>
+                        <a href="blog.html">Blog</a>
+                        <a href="kontakt.html">Kontakt</a>
+                    </div>
+                </div>
+
+                <div class="footer-kolona">
+
+                    <p class="footer-naslov">Profesionalne informacije</p>
+
+                    <div class="footer-podatak">
+                        <span>LOKACIJA</span>
+                        <p>Sarajevo, Bosna i Hercegovina</p>
+                    </div>
+
+                    <div class="footer-podatak">
+                        <span>OBLAST RADA</span>
+                        <p>Software Development &amp; Testing</p>
+                    </div>
+
+                    <div class="footer-podatak">
+                        <span>E-MAIL</span>
+                        <a href="mailto:elma.memagic@example.com" class="email-link">
+                            elma.memagic@example.com
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="footer-dno">
+                <p>&copy; 2036 Elma Memagić</p>
+                <p>Lični portfolio | Vizija budućnosti</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <a href="#vrh" class="povratak-na-vrh" aria-label="Povratak na vrh stranice" title="Povratak na vrh stranice">
+        &uarr;
+    </a>
+
+</body>
+
+</html>

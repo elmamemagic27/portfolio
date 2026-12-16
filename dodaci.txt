@@ -1,0 +1,6 @@
+
+1. Profesionalna vremenska linija - hronološki prikaz profesionalnog iskustva i razvoja karijere.
+2. Interaktivni sadržaj bloga - direktna navigacija do pojedinačnih objava i njihovo vizuelno označavanje pomoću CSS selektora :target.
+3. Često postavljana pitanja (FAQ) - otvaranje i zatvaranje odgovora pomoću HTML details i summary elemenata, bez JavaScripta.
+4. Profesionalni ciljevi - prikaz budućih profesionalnih planova kroz responzivne kartice.
+5. Povratak na vrh stranice - fiksirano navigacijsko dugme sa efektom postepenog skrolanja.
